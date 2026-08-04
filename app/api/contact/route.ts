@@ -1,9 +1,9 @@
 import { Resend } from 'resend';
 
-const resend = new Resend(process.env.RESEND_API_KEY);
-
 export async function POST(req: Request) {
   try {
+    // ponytail: constructed per-request so a missing key can't break the build
+    const resend = new Resend(process.env.RESEND_API_KEY);
     const { name, email, phone, subject, message } = await req.json();
 
     if (!name || !email || !message) {
