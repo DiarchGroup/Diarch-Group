@@ -1083,7 +1083,7 @@ h1, h2, h3, h4, p { margin: 0; }
   max-width: 1100px;
 }
 .mission-text .accent { color: var(--bronze); font-style: italic; }
-.mission-foot { margin-top: 48px; display: flex; gap: 64px; flex-wrap: wrap; align-items: end; }
+.mission-foot { margin-top: 48px; display: flex; gap: 64px; flex-wrap: wrap; align-items: flex-end; }
 .mission-stat .num {
   font-family: var(--serif);
   font-size: 56px;
