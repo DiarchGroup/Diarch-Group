@@ -2,12 +2,6 @@
 
 import { useRef, useState, useEffect, useCallback } from 'react';
 
-const ArrowIcon = () => (
-  <svg width="14" height="8" viewBox="0 0 14 8" fill="none" stroke="currentColor" strokeWidth="1.5">
-    <path d="M0 4h13M9 1l3 3-3 3" />
-  </svg>
-);
-
 const cards = [
   {
     icon: (
@@ -213,9 +207,6 @@ export default function PracticesCarousel() {
                 <div className="icon">{card.icon}</div>
                 <h3>{card.title}</h3>
                 <p>{card.desc}</p>
-                <a href="#" className="link">
-                  Learn more <ArrowIcon />
-                </a>
               </article>
             ))}
           </div>

@@ -117,7 +117,7 @@ export default function Header() {
             {(['verticals', 'about', 'insights'] as NonNullable<Panel>[]).map((panel) => (
               <a
                 key={panel}
-                href={panel === 'verticals' ? '/verticals' : `#${panel}`}
+                href={panel === 'verticals' ? '/verticals' : `/#${panel}`}
                 data-menu={panel}
                 aria-haspopup="true"
                 className={activePanel === panel ? 'open' : ''}
@@ -135,7 +135,7 @@ export default function Header() {
                 <span className="caret" />
               </a>
             ))}
-            <a href="#careers" onMouseEnter={() => closeMega()}>
+            <a href="/#careers" onMouseEnter={() => closeMega()}>
               Careers
             </a>
           </nav>
@@ -233,37 +233,37 @@ export default function Header() {
                 <div className="eyebrow muted">About</div>
                 <h4>Founded in Bihar. Built for India.</h4>
                 <p>Ranjan Kumar Ojha founded Diarch Group in 2014 with a vision to build world-class businesses from Bihar.</p>
-                <a href="#about" className="link">
+                <a href="/#about" className="link">
                   Our story <ArrowIcon />
                 </a>
               </div>
               <div className="mega-col">
                 <h5>Leadership</h5>
                 <ul>
-                  <li><a href="#about">Ranjan Kumar Ojha<small>Founder &amp; Chairman</small></a></li>
-                  <li><a href="#about">Our Vision<small>Bihar to the world</small></a></li>
-                  <li><a href="#about">Governance<small>How we operate</small></a></li>
-                  <li><a href="#about">History<small>EST. 2014</small></a></li>
+                  <li><a href="/#about">Ranjan Kumar Ojha<small>Founder &amp; Chairman</small></a></li>
+                  <li><a href="/#about">Our Vision<small>Bihar to the world</small></a></li>
+                  <li><span>Governance<small>How we operate</small></span></li>
+                  <li><a href="/#about">History<small>EST. 2014</small></a></li>
                 </ul>
               </div>
               <div className="mega-col">
                 <h5>Presence</h5>
                 <ul>
-                  <li><a href="#sectors">Bihar &amp; East India<small>Patna HQ &amp; key cities</small></a></li>
-                  <li><a href="#sectors">Pan India<small>Delhi, Mumbai, Bangalore</small></a></li>
-                  <li><a href="#sectors">International<small>Dubai, Singapore &amp; more</small></a></li>
+                  <li><a href="/#sectors">Bihar &amp; East India<small>Patna HQ &amp; key cities</small></a></li>
+                  <li><a href="/#sectors">Pan India<small>Delhi, Mumbai, Bangalore</small></a></li>
+                  <li><a href="/#sectors">International<small>Dubai, Singapore &amp; more</small></a></li>
                 </ul>
               </div>
               <div className="mega-col">
                 <h5>Connect</h5>
                 <ul>
-                  <li><a href="#insights">Newsroom<small>Latest updates</small></a></li>
-                  <li><a href="#careers">Careers<small>Join the team</small></a></li>
+                  <li><a href="/#insights">Newsroom<small>Latest updates</small></a></li>
+                  <li><a href="/#careers">Careers<small>Join the team</small></a></li>
                   <li><a href="/contact">Contact<small>Get in touch</small></a></li>
                   <li><a href="mailto:info@diarchgroup.com">Email Us<small>info@diarchgroup.com</small></a></li>
                 </ul>
               </div>
-              <a href="#about" className="mega-feature">
+              <a href="/#about" className="mega-feature">
                 <div className="ph dark" data-label="/photo: Ranjan Kumar Ojha" style={{ position: 'absolute', inset: 0 }} />
                 <div style={{ position: 'relative', zIndex: 1 }}>
                   <div className="eyebrow">Founder</div>
@@ -285,37 +285,37 @@ export default function Header() {
                 <div className="eyebrow muted">Insights</div>
                 <h4>News &amp; perspectives from Diarch.</h4>
                 <p>Updates from across our 12 verticals: business, trade, media, and more.</p>
-                <a href="#insights" className="link">
+                <a href="/#insights" className="link">
                   All updates <ArrowIcon />
                 </a>
               </div>
               <div className="mega-col">
                 <h5>Latest</h5>
                 <ul>
-                  <li><a href="#insights">DiarchGo Expansion<small>Jun 2026</small></a></li>
-                  <li><a href="#insights">Buildcon Contract Win<small>May 2026</small></a></li>
-                  <li><a href="#insights">Diarch News Launch<small>Apr 2026</small></a></li>
-                  <li><a href="#insights">Diarch 360 Update<small>Mar 2026</small></a></li>
+                  <li><a href="https://www.diarchgo.com" target="_blank" rel="noopener noreferrer">DiarchGo Expansion<small>Jun 2026</small></a></li>
+                  <li><a href="https://www.diarchbuildcon.com" target="_blank" rel="noopener noreferrer">Buildcon Contract Win<small>May 2026</small></a></li>
+                  <li><a href="https://www.diarchnews.com" target="_blank" rel="noopener noreferrer">Diarch News Launch<small>Apr 2026</small></a></li>
+                  <li><a href="https://www.diarch360.com" target="_blank" rel="noopener noreferrer">Diarch 360 Update<small>Mar 2026</small></a></li>
                 </ul>
               </div>
               <div className="mega-col">
                 <h5>By Vertical</h5>
                 <ul>
-                  <li><a href="#insights">Commerce &amp; Retail<small>DiarchGo, Organic, Food</small></a></li>
-                  <li><a href="#insights">Infrastructure<small>Buildcon, RCC &amp; Paints</small></a></li>
-                  <li><a href="#insights">Media &amp; Entertainment<small>Diarch News, DEN</small></a></li>
-                  <li><a href="#insights">Technology<small>Diarch 360</small></a></li>
+                  <li><span>Commerce &amp; Retail<small>DiarchGo, Organic, Food</small></span></li>
+                  <li><span>Infrastructure<small>Buildcon, RCC &amp; Paints</small></span></li>
+                  <li><span>Media &amp; Entertainment<small>Diarch News, DEN</small></span></li>
+                  <li><span>Technology<small>Diarch 360</small></span></li>
                 </ul>
               </div>
               <div className="mega-col">
                 <h5>Press</h5>
                 <ul>
-                  <li><a href="#insights">Press Releases</a></li>
-                  <li><a href="#insights">Media Coverage</a></li>
+                  <li><span>Press Releases</span></li>
+                  <li><span>Media Coverage</span></li>
                   <li><a href="/contact">Media Enquiries</a></li>
                 </ul>
               </div>
-              <a href="#insights" className="mega-feature">
+              <a href="https://www.diarchgo.com" target="_blank" rel="noopener noreferrer" className="mega-feature">
                 <div className="ph bronze" data-label="/photo: Bihar landscape" style={{ position: 'absolute', inset: 0 }} />
                 <div style={{ position: 'relative', zIndex: 1 }}>
                   <div className="eyebrow">Update · Jun 2026</div>

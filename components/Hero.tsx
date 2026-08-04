@@ -8,7 +8,7 @@ const SLIDES = [
     eyebrow: 'Diarch Group',
     tagline: "Building India's future, one venture at a time.",
     sub: 'A diversified conglomerate built from Bihar. 12 verticals, across India and the world.',
-    cta: { label: 'Meet the Chairman', href: '#about' },
+    cta: { label: 'Meet the Chairman', href: '/#about' },
   },
   {
     image: '/images/james-sullivan-ESZRBtkQ_f8-unsplash.jpg',

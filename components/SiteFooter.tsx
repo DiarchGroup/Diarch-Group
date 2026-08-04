@@ -42,10 +42,10 @@ export default function SiteFooter() {
           <div className="footer-col">
             <h5>Company</h5>
             <ul>
-              <li><a href="#about">About Ranjan Kumar Ojha</a></li>
-              <li><a href="#about">Our Story</a></li>
-              <li><a href="#insights">News &amp; Insights</a></li>
-              <li><a href="#careers">Careers</a></li>
+              <li><a href="/#about">About Ranjan Kumar Ojha</a></li>
+              <li><a href="/#about">Our Story</a></li>
+              <li><a href="/#insights">News &amp; Insights</a></li>
+              <li><a href="/#careers">Careers</a></li>
             </ul>
           </div>
           <div className="footer-col">
@@ -62,8 +62,6 @@ export default function SiteFooter() {
         <div className="footer-legal">
           <div>© 2014-2026 Diarch Group. All rights reserved.</div>
           <div className="footer-legal-links">
-            <a href="#">Privacy</a>
-            <a href="#">Terms</a>
             <a href="/contact">Contact</a>
           </div>
         </div>

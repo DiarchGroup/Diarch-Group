@@ -440,7 +440,9 @@ h1, h2, h3, h4, p { margin: 0; }
   flex-direction: column;
   gap: 16px;
 }
-.mega-col li a {
+/* span = section that has no page yet: same type, no link affordance */
+.mega-col li a,
+.mega-col li > span {
   display: block;
   font-family: var(--serif);
   font-size: 19px;
@@ -449,7 +451,12 @@ h1, h2, h3, h4, p { margin: 0; }
   color: var(--ink);
   transition: color .15s ease, transform .25s cubic-bezier(.32,.72,.32,1);
 }
-.mega-col li a small {
+.mega-col li > span {
+  color: var(--ink-soft);
+  cursor: default;
+}
+.mega-col li a small,
+.mega-col li > span small {
   display: block;
   font-family: var(--sans);
   font-size: 12px;

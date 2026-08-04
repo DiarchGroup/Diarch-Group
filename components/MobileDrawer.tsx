@@ -34,9 +34,9 @@ export default function MobileDrawer({ isOpen, onClose }: MobileDrawerProps) {
       </div>
       <nav>
         <a href="/verticals" onClick={onClose}>Verticals</a>
-        <a href="#about" onClick={onClose}>About</a>
-        <a href="#insights" onClick={onClose}>Insights</a>
-        <a href="#careers" onClick={onClose}>Careers</a>
+        <a href="/#about" onClick={onClose}>About</a>
+        <a href="/#insights" onClick={onClose}>Insights</a>
+        <a href="/#careers" onClick={onClose}>Careers</a>
         <a href="/contact" onClick={onClose}>Contact Us</a>
       </nav>
     </div>
