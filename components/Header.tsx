@@ -135,7 +135,7 @@ export default function Header() {
                 <span className="caret" />
               </a>
             ))}
-            <a href="/#careers" onMouseEnter={() => closeMega()}>
+            <a href="/careers" onMouseEnter={() => closeMega()}>
               Careers
             </a>
           </nav>
@@ -258,7 +258,7 @@ export default function Header() {
                 <h5>Connect</h5>
                 <ul>
                   <li><a href="/#insights">Newsroom<small>Latest updates</small></a></li>
-                  <li><a href="/#careers">Careers<small>Join the team</small></a></li>
+                  <li><a href="/careers">Careers<small>Join the team</small></a></li>
                   <li><a href="/contact">Contact<small>Get in touch</small></a></li>
                   <li><a href="mailto:info@diarchgroup.com">Email Us<small>info@diarchgroup.com</small></a></li>
                 </ul>

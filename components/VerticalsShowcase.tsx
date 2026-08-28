@@ -11,8 +11,8 @@ const VERTICALS = [
   { title: 'Diarch International', tagline: 'Trade routes that connect India to the world.', image: '/images/andy-li-CpsTAUPoScw-unsplash.jpg' },
   { title: 'Diarch 360', tagline: 'One operating system for Indian enterprise.', image: '/images/diarch360.jpg' },
   { title: 'Diarch News', tagline: 'Journalism from the ground, for the ground.', image: '/images/news.jpg' },
-  { title: 'Diarch Entertainment', tagline: 'Stories made in Bihar, watched everywhere.', image: '/images/new2.jpg' },
-  { title: 'Diarch Food Court', tagline: 'Hospitality that fills a city’s tables.', image: '/images/spices3.jpg' },
+  { title: 'Diarch Entertainment', tagline: 'Stories made in Bihar, watched everywhere.', image: '/images/diarch-news-studio-broadcast.jpg' },
+  { title: 'Diarch Food Court', tagline: 'Hospitality that fills a city’s tables.', image: '/images/diarch-organic-spices-bihar-produce.jpg' },
   { title: 'Kaansara Luxury Metals', tagline: 'Heritage craft, cast for a modern India.', image: '/images/brass.jpg' },
   { title: 'RCC & Paints', tagline: 'The materials behind every project we build.', image: '/images/paint.jpg' },
   { title: 'Diarch Marketing', tagline: 'Brand building for India’s next generation of business.', image: '/images/paperbag.jpg' },
@@ -42,7 +42,7 @@ export default function VerticalsShowcase() {
       <div className="showcase-stage">
         {VERTICALS.map((v, i) => (
           <div key={v.title} className={`showcase-slide${i === index ? ' active' : ''}`} aria-hidden={i !== index}>
-            <img src={v.image} alt="" className="showcase-img" />
+            <img src={v.image} alt={`${v.title} — ${v.tagline}`} className="showcase-img" />
           </div>
         ))}
         <div className="showcase-scrim" />

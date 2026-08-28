@@ -7,12 +7,12 @@ import { verticalHref, isExternal } from '@/lib/verticals';
 const VERTICALS = [
   {
     title: 'Real Estate & Infrastructure',
-    image: '/images/construction2.jpg',
+    image: '/images/diarch-buildcon-infrastructure-project.jpg',
     tags: ['Diarch Homes', 'Diarch Buildcon', 'RCC & Paints'],
   },
   {
     title: 'Commerce & Hospitality',
-    image: '/images/spices3.jpg',
+    image: '/images/diarch-organic-spices-bihar-produce.jpg',
     tags: ['DiarchGo', 'Diarch Food Court'],
   },
   {
@@ -45,8 +45,8 @@ const COMPANIES = [
   { title: 'Diarch International', image: '/images/export.jpg' },
   { title: 'Diarch 360', image: '/images/diarch360-2.jpg' },
   { title: 'Diarch News', image: '/images/news.jpg' },
-  { title: 'Diarch Entertainment', image: '/images/new2.jpg' },
-  { title: 'Diarch Food Court', image: '/images/spices3.jpg' },
+  { title: 'Diarch Entertainment', image: '/images/diarch-news-studio-broadcast.jpg' },
+  { title: 'Diarch Food Court', image: '/images/diarch-organic-spices-bihar-produce.jpg' },
   { title: 'Kaansara Luxury Metals', image: '/images/brass3.jpg' },
   { title: 'RCC & Paints', image: '/images/paint2.jpg' },
   { title: 'Diarch Marketing', image: '/images/paperbag.jpg' },
@@ -108,7 +108,7 @@ export default function BusinessesSection() {
                   onClick={() => setActive(i)}
                   aria-current={i === active}
                 >
-                  <img src={v.image} alt="" />
+                  <img src={v.image} alt={`Diarch Group ${v.title} vertical`} />
                   <span className="biz-tile-label">
                     {v.title}
                     <Arrow />
@@ -140,7 +140,7 @@ export default function BusinessesSection() {
                   ? { target: '_blank', rel: 'noopener noreferrer' }
                   : {})}
               >
-                <img src={c.image} alt="" />
+                <img src={c.image} alt={`${c.title} — a Diarch Group company`} />
                 <span className="biz-company-label">
                   {c.title}
                   <Arrow />

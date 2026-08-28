@@ -6,8 +6,10 @@ import ScrollReveal from '@/components/ScrollReveal';
 import { verticalHref, isExternal } from '@/lib/verticals';
 
 export const metadata: Metadata = {
-  title: 'Verticals | Diarch Group',
-  description: '12 businesses across real estate, infrastructure, commerce, media, trade, technology and metals.',
+  title: 'Our Businesses | Diarch Homes, DiarchGo, Buildcon & More — Diarch Group',
+  description:
+    "Explore Diarch Group's 12 verticals — Diarch Homes, DiarchGo, Diarch Buildcon, Diarch Organic, Diarch International, Diarch 360, Diarch News and more, built from Bihar.",
+  alternates: { canonical: '/verticals' },
 };
 
 const VERTICALS = [

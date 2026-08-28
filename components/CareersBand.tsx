@@ -4,7 +4,7 @@ export default function CareersBand() {
       <div className="container careers-grid">
         <div className="careers-photo-wrap">
           <img
-            src="/images/scott-blake-x-ghf9LjrVg-unsplash.jpg"
+            src="/images/diarch-group-site-team-bihar.jpg"
             alt="Diarch Group site team on a project"
             className="careers-photo"
           />
@@ -19,7 +19,7 @@ export default function CareersBand() {
             real estate to quick commerce. If you are driven, curious, and want to build something
             that lasts, there is a place for you here.
           </p>
-          <a href="/contact" className="btn btn-primary">
+          <a href="/careers" className="btn btn-primary">
             Explore Opportunities
             <svg className="arrow" viewBox="0 0 18 10" fill="none" stroke="currentColor" strokeWidth="1.5">
               <path d="M0 5h17M12 1l4 4-4 4" />

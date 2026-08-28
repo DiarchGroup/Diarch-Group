@@ -11,7 +11,7 @@ const SLIDES = [
     cta: { label: 'Meet the Chairman', href: '/#about' },
   },
   {
-    image: '/images/james-sullivan-ESZRBtkQ_f8-unsplash.jpg',
+    image: '/images/diarch-group-real-estate-development.jpg',
     eyebrow: 'Infrastructure & Energy',
     tagline: 'Infrastructure that carries a nation forward.',
     sub: 'Roads, real estate and power projects delivered at state scale.',
@@ -49,7 +49,7 @@ export default function Hero() {
           className={`hero-slide${i === index ? ' active' : ''}`}
           aria-hidden={i !== index}
         >
-          <img src={s.image} alt="" className="hero-slide-img" />
+          <img src={s.image} alt={`Diarch Group ${s.eyebrow} — ${s.tagline}`} className="hero-slide-img" />
         </div>
       ))}
       <div className="hero-scrim" />

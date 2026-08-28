@@ -45,7 +45,7 @@ export default function SiteFooter() {
               <li><a href="/#about">About Ranjan Kumar Ojha</a></li>
               <li><a href="/#about">Our Story</a></li>
               <li><a href="/#insights">News &amp; Insights</a></li>
-              <li><a href="/#careers">Careers</a></li>
+              <li><a href="/careers">Careers</a></li>
             </ul>
           </div>
           <div className="footer-col">
