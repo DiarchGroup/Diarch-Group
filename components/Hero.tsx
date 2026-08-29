@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import Image from 'next/image';
 
 const SLIDES = [
   {
@@ -49,7 +50,14 @@ export default function Hero() {
           className={`hero-slide${i === index ? ' active' : ''}`}
           aria-hidden={i !== index}
         >
-          <img src={s.image} alt={`Diarch Group ${s.eyebrow} — ${s.tagline}`} className="hero-slide-img" />
+          <Image
+            src={s.image}
+            alt={`Diarch Group ${s.eyebrow} — ${s.tagline}`}
+            fill
+            priority={i === 0}
+            sizes="100vw"
+            className="hero-slide-img"
+          />
         </div>
       ))}
       <div className="hero-scrim" />

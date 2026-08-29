@@ -1,4 +1,4 @@
-/* eslint-disable @next/next/no-img-element */
+import Image from 'next/image';
 import { INSIGHTS } from '@/lib/insights';
 
 const ArrowIcon = () => (
@@ -24,7 +24,7 @@ export default function InsightsGrid() {
           {INSIGHTS.map((a, i) => (
             <article className={CLASSNAMES[i] ?? 'insight'} key={a.slug}>
               <div className="insight-img">
-                <img src={a.img} alt={a.alt} className="insight-photo" />
+                <Image src={a.img} alt={a.alt} fill sizes="(max-width: 900px) 100vw, 33vw" className="insight-photo" />
               </div>
               <div className="insight-body">
                 <div className="meta">
@@ -34,7 +34,7 @@ export default function InsightsGrid() {
                   <a href={`/insights/${a.slug}`}>{a.title}</a>
                 </h3>
                 <p>{a.excerpt}</p>
-                <a href={`/insights/${a.slug}`} className="link">
+                <a href={`/insights/${a.slug}`} className="link" aria-label={`Read more: ${a.title}`}>
                   Read more <ArrowIcon />
                 </a>
               </div>
