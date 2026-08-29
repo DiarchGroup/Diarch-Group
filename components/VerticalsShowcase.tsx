@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import Image from 'next/image';
 import { verticalHref, isExternal } from '@/lib/verticals';
 
 const VERTICALS = [
@@ -42,7 +43,14 @@ export default function VerticalsShowcase() {
       <div className="showcase-stage">
         {VERTICALS.map((v, i) => (
           <div key={v.title} className={`showcase-slide${i === index ? ' active' : ''}`} aria-hidden={i !== index}>
-            <img src={v.image} alt={`${v.title} — ${v.tagline}`} className="showcase-img" />
+            <Image
+              src={v.image}
+              alt={`${v.title} — ${v.tagline}`}
+              fill
+              priority={i === 0}
+              sizes="100vw"
+              className="showcase-img"
+            />
           </div>
         ))}
         <div className="showcase-scrim" />
@@ -92,7 +100,7 @@ export default function VerticalsShowcase() {
               aria-label={v.title}
               aria-current={i === index}
             >
-              <img src={v.image} alt="" />
+              <Image src={v.image} alt="" fill sizes="150px" />
               <span className="showcase-thumb-label">{v.title}</span>
             </button>
           ))}

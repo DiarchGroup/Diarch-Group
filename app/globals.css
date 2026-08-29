@@ -14,7 +14,7 @@
   --ink:     #f3efe6;
   --ink-2:   #cfc7b6;
   --ink-soft:#9b9384;
-  --muted:   #7a7367;
+  --muted:   #867e71; /* WCAG AA contrast (>=4.5:1) against --midnight and --paper-2 */
 
   /* accent */
   --bronze:  var(--antique);   /* antique gold on the dark surface */
@@ -1352,7 +1352,7 @@ h1, h2, h3, h4, p { margin: 0; }
   gap: 48px;
   margin-top: 48px;
 }
-.region h4 {
+.region h3 {
   font-family: var(--mono);
   font-size: 11px;
   letter-spacing: 0.16em;
@@ -1395,7 +1395,8 @@ h1, h2, h3, h4, p { margin: 0; }
   gap: 80px;
   align-items: center;
 }
-.careers-photo { aspect-ratio: 4/3; width: 100%; object-fit: cover; }
+.careers-photo-wrap { position: relative; aspect-ratio: 4/3; width: 100%; overflow: hidden; }
+.careers-photo { object-fit: cover; }
 .careers .eyebrow { color: var(--bronze-3); margin-bottom: 24px; }
 .careers h2 { color: var(--paper-ink); margin-bottom: 24px; }
 .careers h2 .accent { color: var(--bronze-3); font-style: italic; }
@@ -1416,7 +1417,7 @@ h1, h2, h3, h4, p { margin: 0; }
   margin-bottom: 80px;
 }
 .footer-brand p { font-size: 14px; color: var(--ink-soft); max-width: 280px; line-height: 1.55; }
-.footer-col h5 {
+.footer-col h3 {
   font-family: var(--mono);
   font-size: 11px;
   letter-spacing: 0.16em;
@@ -1657,12 +1658,17 @@ h1, h2, h3, h4, p { margin: 0; }
 }
 
 /* Article / careers long-form pages */
-.article-img {
+.article-img-wrap {
+  position: relative;
   width: 100%;
+  aspect-ratio: 16/9;
   max-height: 480px;
-  object-fit: cover;
   border-radius: 2px;
+  overflow: hidden;
   margin-bottom: 48px;
+}
+.article-img {
+  object-fit: cover;
 }
 .article-body {
   max-width: 720px;
