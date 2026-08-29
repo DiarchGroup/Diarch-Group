@@ -35,7 +35,7 @@ export default function InsightsGrid() {
                 </h3>
                 <p>{a.excerpt}</p>
                 <a href={`/insights/${a.slug}`} className="link">
-                  Read more <ArrowIcon />
+                  Read more: {a.title} <ArrowIcon />
                 </a>
               </div>
             </article>
