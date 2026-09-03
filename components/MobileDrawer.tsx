@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect } from 'react';
+import Image from 'next/image';
 
 interface MobileDrawerProps {
   isOpen: boolean;
@@ -20,7 +21,7 @@ export default function MobileDrawer({ isOpen, onClose }: MobileDrawerProps) {
       id="drawer"
     >
       <div className="drawer-head">
-        <span className="wordmark"><img src="/diarch_group.png" alt="Diarch Group" className="wordmark-logo" /></span>
+        <span className="wordmark"><Image src="/diarch_group.png" alt="Diarch Group" className="wordmark-logo" width={131} height={92} sizes="131px" priority /></span>
         <button
           className="menu-btn"
           onClick={onClose}

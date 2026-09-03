@@ -1,13 +1,18 @@
+import Image from 'next/image';
+
 export default function LetterFeature() {
   return (
     <section className="letter reveal" id="about" data-screen-label="05 Letter">
       <div className="container letter-grid">
         <div className="letter-photo-wrap">
-          <img
-            src="/Ranjan-Kumar-Ojha.jpg.webp?v=2"
+          <Image
+            src="/Ranjan-Kumar-Ojha.jpg.webp"
             alt="Ranjan Kumar Ojha, Chairman"
             className="letter-photo"
-            style={{ objectFit: 'cover', width: '100%' }}
+            width={420}
+            height={504}
+            sizes="(max-width: 900px) 100vw, 420px"
+            style={{ objectFit: 'cover', width: '100%', height: 'auto' }}
           />
         </div>
         <div className="letter-text">

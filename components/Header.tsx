@@ -2,6 +2,7 @@
 
 import { useState, useEffect, useRef, useCallback } from 'react';
 import MobileDrawer from './MobileDrawer';
+import Image from 'next/image';
 
 type Panel = 'verticals' | 'about' | 'insights' | null;
 
@@ -110,7 +111,7 @@ export default function Header() {
       >
         <div className="container header-inner">
           <a href="/" className="wordmark" aria-label="Diarch Group home">
-            <img src="/diarch_group.png" alt="Diarch Group" className="wordmark-logo" />
+            <Image src="/diarch_group.png" alt="Diarch Group" className="wordmark-logo" width={131} height={92} sizes="131px" priority />
           </a>
 
           <nav className="nav" aria-label="Primary">

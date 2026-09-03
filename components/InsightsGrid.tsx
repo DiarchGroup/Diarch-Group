@@ -1,5 +1,5 @@
-/* eslint-disable @next/next/no-img-element */
 import { INSIGHTS } from '@/lib/insights';
+import Image from 'next/image';
 
 const ArrowIcon = () => (
   <svg width="14" height="8" viewBox="0 0 14 8" fill="none" stroke="currentColor" strokeWidth="1.5">
@@ -24,7 +24,14 @@ export default function InsightsGrid() {
           {INSIGHTS.map((a, i) => (
             <article className={CLASSNAMES[i] ?? 'insight'} key={a.slug}>
               <div className="insight-img">
-                <img src={a.img} alt={a.alt} className="insight-photo" />
+                <Image
+                  src={a.img}
+                  alt={a.alt}
+                  className="insight-photo"
+                  fill
+                  sizes="(max-width: 900px) 100vw, 33vw"
+                  quality={68}
+                />
               </div>
               <div className="insight-body">
                 <div className="meta">

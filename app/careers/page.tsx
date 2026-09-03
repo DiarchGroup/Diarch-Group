@@ -1,5 +1,5 @@
-/* eslint-disable @next/next/no-img-element */
 import type { Metadata } from 'next';
+import Image from 'next/image';
 import Header from '@/components/Header';
 import SiteFooter from '@/components/SiteFooter';
 import ScrollReveal from '@/components/ScrollReveal';
@@ -39,10 +39,14 @@ export default function CareersPage() {
 
         <section className="contact-body reveal">
           <div className="container">
-            <img
+            <Image
               src="/images/diarch-group-site-team-bihar.jpg"
               alt="Diarch Group site team on a project in Bihar"
               className="article-img"
+              width={1200}
+              height={800}
+              sizes="(max-width: 900px) 100vw, 900px"
+              quality={70}
             />
 
             <div className="article-body">

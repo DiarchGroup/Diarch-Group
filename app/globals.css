@@ -14,7 +14,7 @@
   --ink:     #f3efe6;
   --ink-2:   #cfc7b6;
   --ink-soft:#9b9384;
-  --muted:   #7a7367;
+  --muted:   #948d80;
 
   /* accent */
   --bronze:  var(--antique);   /* antique gold on the dark surface */
@@ -1033,7 +1033,7 @@ h1, h2, h3, h4, p { margin: 0; }
 @media (max-width: 1100px) {
   .biz { overflow: visible; }
   .biz-split { grid-template-columns: 1fr; }
-  .biz-tiles { grid-auto-rows: 150px; }
+  .biz-tiles { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 150px; }
   .biz-preview { min-height: 320px; }
   .biz-companies { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 130px; }
 }
@@ -1356,7 +1356,7 @@ h1, h2, h3, h4, p { margin: 0; }
   gap: 48px;
   margin-top: 48px;
 }
-.region h4 {
+.region h3 {
   font-family: var(--mono);
   font-size: 11px;
   letter-spacing: 0.16em;
@@ -1399,7 +1399,7 @@ h1, h2, h3, h4, p { margin: 0; }
   gap: 80px;
   align-items: center;
 }
-.careers-photo { aspect-ratio: 4/3; width: 100%; object-fit: cover; }
+.careers-photo { aspect-ratio: 4/3; width: 100%; height: auto; object-fit: cover; }
 .careers .eyebrow { color: var(--bronze-3); margin-bottom: 24px; }
 .careers h2 { color: var(--paper-ink); margin-bottom: 24px; }
 .careers h2 .accent { color: var(--bronze-3); font-style: italic; }
@@ -1420,7 +1420,7 @@ h1, h2, h3, h4, p { margin: 0; }
   margin-bottom: 80px;
 }
 .footer-brand p { font-size: 14px; color: var(--ink-soft); max-width: 280px; line-height: 1.55; }
-.footer-col h5 {
+.footer-col h3 {
   font-family: var(--mono);
   font-size: 11px;
   letter-spacing: 0.16em;
@@ -1663,6 +1663,7 @@ h1, h2, h3, h4, p { margin: 0; }
 /* Article / careers long-form pages */
 .article-img {
   width: 100%;
+  height: auto;
   max-height: 480px;
   object-fit: cover;
   border-radius: 2px;
@@ -1704,3 +1705,16 @@ h1, h2, h3, h4, p { margin: 0; }
   margin: 16px 0 0;
 }
 .article-more li { padding: 8px 0; }
+
+/* screen-reader-only text — gives generic link labels ("Read more") real context */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}

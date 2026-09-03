@@ -1,5 +1,5 @@
-/* eslint-disable @next/next/no-img-element */
 import type { Metadata } from 'next';
+import Image from 'next/image';
 import { notFound } from 'next/navigation';
 import Header from '@/components/Header';
 import SiteFooter from '@/components/SiteFooter';
@@ -80,10 +80,15 @@ export default async function InsightPage({ params }: { params: Promise<{ slug: 
 
           <section className="contact-body reveal">
             <div className="container">
-              <img
+              <Image
                 src={post.img}
                 alt={post.alt}
                 className="article-img"
+                width={1200}
+                height={800}
+                sizes="(max-width: 900px) 100vw, 900px"
+                quality={70}
+                priority
               />
               <div className="article-body">
                 {post.body.map((para) => (

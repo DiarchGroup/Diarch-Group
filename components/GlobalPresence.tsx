@@ -10,7 +10,7 @@ export default function GlobalPresence() {
           </h2>
           <div className="presence-regions">
             <div className="region">
-              <h4>Bihar &amp; East India</h4>
+              <h3>Bihar &amp; East India</h3>
               <ul>
                 <li>Patna <span className="hq">HQ</span></li>
                 <li>Gaya</li>
@@ -20,7 +20,7 @@ export default function GlobalPresence() {
               </ul>
             </div>
             <div className="region">
-              <h4>Pan India</h4>
+              <h3>Pan India</h3>
               <ul>
                 <li>Delhi <span className="hq">Hub</span></li>
                 <li>Mumbai</li>
@@ -30,7 +30,7 @@ export default function GlobalPresence() {
               </ul>
             </div>
             <div className="region">
-              <h4>International</h4>
+              <h3>International</h3>
               <ul>
                 <li>Dubai <span className="hq">Trade Hub</span></li>
                 <li>Singapore</li>

@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { verticalHref, isExternal } from '@/lib/verticals';
+import Image from 'next/image';
 
 // 12 verticals clubbed into 6 categories
 const VERTICALS = [
@@ -112,7 +113,13 @@ export default function BusinessesSection() {
                   onClick={() => setActive(i)}
                   aria-current={i === active}
                 >
-                  <img src={v.image} alt={`Diarch Group ${v.title} vertical`} />
+                  <Image
+                    src={v.image}
+                    alt={`Diarch Group ${v.title} vertical`}
+                    fill
+                    sizes="(max-width: 1100px) 50vw, 25vw"
+                    quality={65}
+                  />
                   <span className="biz-tile-label">
                     {v.title}
                     <Arrow />
@@ -122,7 +129,14 @@ export default function BusinessesSection() {
             </div>
 
             <div className="biz-preview">
-              <img src={current.image} alt={current.title} className="biz-preview-img" />
+              <Image
+                src={current.image}
+                alt={current.title}
+                className="biz-preview-img"
+                fill
+                sizes="(max-width: 1100px) 100vw, 50vw"
+                quality={70}
+              />
               <div className="biz-preview-body">
                 <div className="biz-chips">
                   {current.tags.map((t) => (
@@ -157,7 +171,13 @@ export default function BusinessesSection() {
                   ? { target: '_blank', rel: 'noopener noreferrer' }
                   : {})}
               >
-                <img src={c.image} alt={`${c.title} — a Diarch Group company`} />
+                <Image
+                  src={c.image}
+                  alt={`${c.title} — a Diarch Group company`}
+                  fill
+                  sizes="(max-width: 1100px) 50vw, 25vw"
+                  quality={65}
+                />
                 <span className="biz-company-label">
                   {c.title}
                   <Arrow />

@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import Image from 'next/image';
 
 const SLIDES = [
   {
@@ -49,7 +50,15 @@ export default function Hero() {
           className={`hero-slide${i === index ? ' active' : ''}`}
           aria-hidden={i !== index}
         >
-          <img src={s.image} alt={`Diarch Group ${s.eyebrow} — ${s.tagline}`} className="hero-slide-img" />
+          <Image
+            src={s.image}
+            alt={`Diarch Group ${s.eyebrow} — ${s.tagline}`}
+            className="hero-slide-img"
+            fill
+            sizes="100vw"
+            priority={i === 0}
+            quality={70}
+          />
         </div>
       ))}
       <div className="hero-scrim" />
@@ -58,7 +67,11 @@ export default function Hero() {
         {SLIDES.map((s, i) => (
           <div key={s.image} className={`hero-copy${i === index ? ' active' : ''}`}>
             <span className="eyebrow">{s.eyebrow}</span>
-            <h1 className="display h1">{s.tagline}</h1>
+            {i === 0 ? (
+              <h1 className="display h1">{s.tagline}</h1>
+            ) : (
+              <h2 className="display h1">{s.tagline}</h2>
+            )}
             <p className="lede hero-lede">{s.sub}</p>
             <a href={s.cta.href} className="btn btn-primary btn-on-dark" tabIndex={i === index ? 0 : -1}>
               {s.cta.label}

@@ -18,7 +18,7 @@ export default function SiteFooter() {
             </p>
           </div>
           <div className="footer-col">
-            <h5>Verticals</h5>
+            <h3>Verticals</h3>
             <ul>
               <li><a href="https://www.diarchhomes.com" target="_blank" rel="noopener noreferrer">Diarch Homes</a></li>
               <li><a href="https://www.diarchgo.com" target="_blank" rel="noopener noreferrer">DiarchGo</a></li>
@@ -29,7 +29,7 @@ export default function SiteFooter() {
             </ul>
           </div>
           <div className="footer-col">
-            <h5>More Verticals</h5>
+            <h3>More Verticals</h3>
             <ul>
               <li><a href="https://www.diarchnews.com" target="_blank" rel="noopener noreferrer">Diarch News</a></li>
               <li><a href="/verticals">Diarch Entertainment</a></li>
@@ -40,7 +40,7 @@ export default function SiteFooter() {
             </ul>
           </div>
           <div className="footer-col">
-            <h5>Company</h5>
+            <h3>Company</h3>
             <ul>
               <li><a href="/#about">About Ranjan Kumar Ojha</a></li>
               <li><a href="/#about">Our Story</a></li>
@@ -49,7 +49,7 @@ export default function SiteFooter() {
             </ul>
           </div>
           <div className="footer-col">
-            <h5>Connect</h5>
+            <h3>Connect</h3>
             <ul>
               <li><a href="/contact">Contact Us</a></li>
               <li><a href="/contact">Partnerships</a></li>

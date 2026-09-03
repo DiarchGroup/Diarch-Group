@@ -1,12 +1,18 @@
+import Image from 'next/image';
+
 export default function CareersBand() {
   return (
     <section className="careers reveal" id="careers" data-screen-label="08 Careers" data-nav-dark>
       <div className="container careers-grid">
         <div className="careers-photo-wrap">
-          <img
+          <Image
             src="/images/diarch-group-site-team-bihar.jpg"
             alt="Diarch Group site team on a project"
             className="careers-photo"
+            width={1200}
+            height={900}
+            sizes="(max-width: 900px) 100vw, 50vw"
+            quality={70}
           />
         </div>
         <div>
