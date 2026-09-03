@@ -9,6 +9,7 @@ export const VERTICAL_SITES: Record<string, string> = {
   'Diarch Marketing': 'https://www.diarchmarketing.com',
   'Diarch News': 'https://www.diarchnews.com',
   'Diarch Food Court': 'https://www.diarchfoodcourt.com',
+  'Kaansara Luxury Metals': 'https://kansaara.com',
   DiarchGo: 'https://www.diarchgo.com',
 };
 

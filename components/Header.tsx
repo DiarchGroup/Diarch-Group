@@ -199,7 +199,7 @@ export default function Header() {
                   <li><a href="https://www.diarchbuildcon.com" target="_blank" rel="noopener noreferrer">Diarch Buildcon<small>Government infrastructure contracts</small></a></li>
                   <li><a href="https://www.diarchinternational.com" target="_blank" rel="noopener noreferrer">Diarch International<small>Import &amp; export trade</small></a></li>
                   <li><a href="/verticals">RCC &amp; Paints<small>Construction materials</small></a></li>
-                  <li><a href="/verticals">Kaansara Luxury Metals<small>Luxury metals &amp; jewellery</small></a></li>
+                  <li><a href="https://kansaara.com" target="_blank" rel="noopener noreferrer">Kaansara Luxury Metals<small>Luxury metals &amp; jewellery</small></a></li>
                 </ul>
               </div>
               <div className="mega-col">

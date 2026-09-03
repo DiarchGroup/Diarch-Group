@@ -35,7 +35,7 @@ export default function SiteFooter() {
               <li><a href="/verticals">Diarch Entertainment</a></li>
               <li><a href="https://www.diarchmarketing.com" target="_blank" rel="noopener noreferrer">Diarch Marketing</a></li>
               <li><a href="https://www.diarchfoodcourt.com" target="_blank" rel="noopener noreferrer">Diarch Food Court</a></li>
-              <li><a href="/verticals">Kaansara Luxury Metals</a></li>
+              <li><a href="https://kansaara.com" target="_blank" rel="noopener noreferrer">Kaansara Luxury Metals</a></li>
               <li><a href="/verticals">RCC &amp; Paints</a></li>
             </ul>
           </div>

@@ -67,7 +67,11 @@ export default function BusinessesSection() {
     <section className="biz" id="solutions" data-screen-label="03 Businesses">
       <div className="container">
         <div className="biz-head">
-          <h2 className="biz-title">Businesses</h2>
+          <div className="biz-heading">
+            <span className="eyebrow">The Diarch Group portfolio</span>
+            <h2 className="biz-title">Businesses</h2>
+            <p className="biz-subtitle">Explore our six business verticals and the companies behind them.</p>
+          </div>
           <div className="biz-actions">
             <div className="biz-tabs" role="tablist">
             <button
@@ -122,7 +126,20 @@ export default function BusinessesSection() {
               <div className="biz-preview-body">
                 <div className="biz-chips">
                   {current.tags.map((t) => (
-                    <span key={t} className="biz-chip">{t}</span>
+                    current.title === 'Luxury Metals' && t === 'Kaansara' ? (
+                      <a
+                        key={t}
+                        href={verticalHref('Kaansara Luxury Metals')}
+                        className="biz-chip"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="Visit Kansaara Luxury Metals website"
+                      >
+                        {t}
+                      </a>
+                    ) : (
+                      <span key={t} className="biz-chip">{t}</span>
+                    )
                   ))}
                 </div>
                 <a href="/verticals" className="biz-more">Explore More</a>
